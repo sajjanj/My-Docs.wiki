@@ -6,14 +6,14 @@ With my years of experience with Datawarehousing & ETL and my technical expertis
 
 Some of the artifacts from my previous projects are available at the following locations -
 
-www.hithub.com/sajjanj/My-Docs
+www.github.com/sajjanj/My-Docs
 
-www.hithub.com/sajjanj/rac-home-infa_adm
+www.github.com/sajjanj/rac-home-infa_adm
 
-www.hithub.com/sajjanj/rac-excel-workbooks
+www.github.com/sajjanj/rac-excel-workbooks
 
-www.hithub.com/sajjanj/rac-infa_shared
+www.github.com/sajjanj/rac-infa_shared
 
-www.hithub.com/sajjanj/bhcs-scripts
+www.github.com/sajjanj/bhcs-scripts
 
-www.hithub.com/sajjanj/rac-home-infa_adm-scripts
+www.github.com/sajjanj/rac-home-infa_adm-scripts
